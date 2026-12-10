@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -103,6 +104,13 @@ export default {
 
   // Orders
   orders: {
+    submittedOrders: {
+      title: '提出済み発注',
+      empty: '提出済みの補充発注はまだありません。',
+      error: '提出済み発注の読み込みに失敗しました',
+      leadTime: 'リードタイム',
+      days: '{count}日'
+    },
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
@@ -127,6 +135,41 @@ export default {
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '需要トレンドと予算に基づいて補充発注を計画します',
+    budget: '予算',
+    budgetHint: '予算を調整すると推奨購入品目が表示されます',
+    recommendations: '推奨購入品目',
+    table: {
+      sku: 'SKU',
+      name: '品目',
+      trend: 'トレンド',
+      growth: '成長率',
+      quantity: '数量',
+      unitCost: '単価',
+      lineCost: '明細金額',
+      leadTime: 'リードタイム'
+    },
+    summary: {
+      totalCost: '合計金額',
+      remainingBudget: '残りの予算',
+      leadTime: '全体のリードタイム'
+    },
+    days: '{count}日',
+    empty: 'この予算で推奨できる品目はありません。',
+    loadError: '推奨品目の読み込みに失敗しました',
+    placeOrder: '発注する',
+    confirmTitle: '補充発注の確認',
+    confirmDescription: '発注を送信する前に、以下の品目を確認してください。',
+    confirm: '発注を確定',
+    submitting: '送信中...',
+    submitError: '発注に失敗しました',
+    success: '発注 {number} を送信しました。納品予定日: {date}。',
+    viewOrders: '注文を見る'
   },
 
   // Finance/Spending
@@ -200,6 +243,7 @@ export default {
 
   // Statuses
   status: {
+    submitted: '提出済み',
     delivered: '配達済み',
     shipped: '出荷済み',
     processing: '処理中',
