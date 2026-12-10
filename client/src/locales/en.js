@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -103,6 +104,13 @@ export default {
 
   // Orders
   orders: {
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders have been submitted yet.',
+      error: 'Failed to load submitted orders',
+      leadTime: 'Lead Time',
+      days: '{count} days'
+    },
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
@@ -127,6 +135,41 @@ export default {
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan a restocking order based on demand trends and your budget',
+    budget: 'Budget',
+    budgetHint: 'Adjust the budget to see recommended purchases',
+    recommendations: 'Recommended Purchases',
+    table: {
+      sku: 'SKU',
+      name: 'Item',
+      trend: 'Trend',
+      growth: 'Growth',
+      quantity: 'Qty',
+      unitCost: 'Unit Cost',
+      lineCost: 'Line Cost',
+      leadTime: 'Lead Time'
+    },
+    summary: {
+      totalCost: 'Total Cost',
+      remainingBudget: 'Remaining Budget',
+      leadTime: 'Overall Lead Time'
+    },
+    days: '{count} days',
+    empty: 'No items can be recommended within this budget.',
+    loadError: 'Failed to load recommendations',
+    placeOrder: 'Place Order',
+    confirmTitle: 'Confirm Restocking Order',
+    confirmDescription: 'Review the items below before submitting this order.',
+    confirm: 'Confirm Order',
+    submitting: 'Submitting...',
+    submitError: 'Failed to place order',
+    success: 'Order {number} was submitted. Expected delivery: {date}.',
+    viewOrders: 'View orders'
   },
 
   // Finance/Spending
@@ -200,6 +243,7 @@ export default {
 
   // Statuses
   status: {
+    submitted: 'Submitted',
     delivered: 'Delivered',
     shipped: 'Shipped',
     processing: 'Processing',
